@@ -39,7 +39,7 @@ TickTick fetchAllTasks aggregates project/data responses in Obsync/Services/Dest
 
 TaskNotesSource.swift skips some parse failures with try? and has a paging stop. These require explicit completeness handling. SyncState persistence follows external mutations, establishing an interruption window that needs recovery design.
 
-Official TickTick documentation fetches returned 404/403 during research. Completion visibility, refresh-token behavior and redirect requirements remain verification items. No account was accessed and no task was mutated.
+The initial portal fetches returned 404/403, but the official underlying Markdown was subsequently retrieved. It documents completed-task retrieval with a 200-task response cap and identifies project-data tasks as unfinished. Refresh-token support is not documented. See [TICKTICK.md](TICKTICK.md) for source links and remaining live checks. No account was accessed and no task was mutated.
 
 ## Sources
 

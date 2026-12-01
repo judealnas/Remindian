@@ -58,7 +58,7 @@ Deeper checks are needed for TickTick live semantics, supported TaskNotes versio
 | Proposed boundaries | Medium | Current repository interfaces, pending builds |
 | TaskNotes identity and API setup | High for documented behavior | Official docs, with version drift between pages |
 | TaskNotes mode parity | Medium | Current source inspected, version matrix pending |
-| TickTick completion and OAuth | Low for live behavior | Local adapter inspected, official docs inaccessible |
+| TickTick completion and OAuth | High for documented endpoints; unverified live | Official Markdown retrieved; completed-task endpoint and personal tokens documented; see [TICKTICK.md](TICKTICK.md) |
 | Docker topology | Medium | Official networking docs, host validation pending |
 
 ### Gaps to Address
