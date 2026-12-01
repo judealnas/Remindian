@@ -85,5 +85,46 @@ Qualify pinned TaskNotes v4/v5 and mtn releases; do not infer all-version suppor
 
 ## Traceability
 
-Pending roadmap creation after requirements approval. All 38 requirements are currently unmapped.
+| Requirement | Phase | Status |
+|---|---|---|
+| RUN-01 | Phase 1 | Pending |
+| RUN-02 | Phase 1 | Pending |
+| RUN-04 | Phase 1 | Pending |
+| RUN-05 | Phase 1 | Pending |
+| RUN-06 | Phase 1 | Pending |
+| PROF-01 | Phase 1 | Pending |
+| PROF-02 | Phase 1 | Pending |
+| ID-02 | Phase 1 | Pending |
+| ID-04 | Phase 1 | Pending |
+| TN-01 | Phase 1 | Pending |
+| TN-04 | Phase 1 | Pending |
+| TICK-01 | Phase 1 | Pending |
+| TICK-02 | Phase 1 | Pending |
+| TICK-03 | Phase 1 | Pending |
+| SAFE-01 | Phase 1 | Pending |
+| SAFE-03 | Phase 1 | Pending |
+| ID-03 | Phase 2 | Pending |
+| TN-05 | Phase 2 | Pending |
+| TN-06 | Phase 2 | Pending |
+| TICK-04 | Phase 2 | Pending |
+| TICK-06 | Phase 2 | Pending |
+| SAFE-02 | Phase 2 | Pending |
+| SAFE-04 | Phase 2 | Pending |
+| TN-02 | Phase 3 | Pending |
+| TN-03 | Phase 3 | Pending |
+| ID-01 | Phase 3 | Pending |
+| RUN-03 | Phase 4 | Pending |
+| TICK-05 | Phase 4 | Pending |
+| DOCK-01 | Phase 4 | Pending |
+| DOCK-02 | Phase 4 | Pending |
+| DOCK-03 | Phase 4 | Pending |
+| COMP-01 | Phase 5 | Pending |
+| COMP-02 | Phase 5 | Pending |
+| COMP-03 | Phase 5 | Pending |
+| COMP-04 | Phase 5 | Pending |
+| COMP-05 | Phase 5 | Pending |
+| MAC-01 | Phase 6 | Pending |
+| REL-01 | Phase 6 | Pending |
+
+**Coverage:** 38 total; 38 mapped; 0 unmapped.
 
