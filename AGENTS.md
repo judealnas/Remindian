@@ -4,6 +4,7 @@
 - When referencing research papers, provide links and prefer peer-reviewed sources, then arXiv preprints.
 - Number suggested next-prompt options.
 - Treat `remindian-core` as the effective main branch.
+- Create phase branches as `gsd/phase-{phase}-{slug}` from `remindian-core`. Until that branch is published, use the local `remindian-core` ref; do not fall back to `origin/main` or push merely to satisfy a workflow's remote-base assumption.
 - The generated codebase sections below describe the original macOS implementation. Consult `.planning/ROADMAP.md` and `.planning/REQUIREMENTS.md` for the approved portability work.
 
 <!-- GSD:project-start source:PROJECT.md -->

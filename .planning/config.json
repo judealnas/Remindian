@@ -4,6 +4,11 @@
   "granularity": "standard",
   "parallelization": true,
   "commit_docs": true,
+  "git": {
+    "branching_strategy": "phase",
+    "base_branch": "remindian-core",
+    "phase_branch_template": "gsd/phase-{phase}-{slug}"
+  },
   "workflow": {
     "research": true,
     "plan_check": true,
