@@ -25,7 +25,7 @@ Native OAuth and durable state are prerequisites within phase 1; phase 4 owns fu
 **Mode:** mvp
 **Depends on:** Nothing (first phase)
 **Requirements:** RUN-01, RUN-02, RUN-04, RUN-05, RUN-06, PROF-01, PROF-02, ID-02, ID-04, TN-01, TN-04, TICK-01, TICK-02, TICK-03, SAFE-01, SAFE-03
-**Success Criteria:**
+**Success Criteria**:
 1. An existing profile can be selected, validated and previewed on native Windows and Linux without changing tasks.
 2. A pinned v4 ID-less note and a pinned v5 ID-bearing note create/update TickTick counterparts; remote completion updates the intended notes while preserving custom statuses and unrelated content.
 3. Unavailable files, partial responses, capped completion history and ambiguous identities block unsafe reconciliation with actionable diagnostics.
@@ -37,7 +37,7 @@ Native OAuth and durable state are prerequisites within phase 1; phase 4 owns fu
 **Mode:** mvp
 **Depends on:** Phase 1
 **Requirements:** ID-03, TN-05, TN-06, TICK-04, TICK-06, SAFE-02, SAFE-04
-**Success Criteria:**
+**Success Criteria**:
 1. Adding an ID to a previously linked note preserves its TickTick counterpart.
 2. Configured inbox import creates one TaskNote per remote task; supported metadata/reopening changes follow the documented writeback and conflict rules.
 3. Recurring completion advances according to documented ownership without producing duplicate occurrences.
@@ -50,7 +50,7 @@ Native OAuth and durable state are prerequisites within phase 1; phase 4 owns fu
 **Mode:** mvp
 **Depends on:** Phase 2
 **Requirements:** TN-02, TN-03, ID-01
-**Success Criteria:**
+**Success Criteria**:
 1. Qualified v4/v5 fixtures complete the sync and writeback workflow through mtn on Windows and Linux.
 2. Authenticated HTTP reads and mounted-vault writes operate on the same verified vault; pagination reaches the complete task set.
 3. Restarting, relocating the mount or changing access mode retains existing destination IDs.
@@ -62,7 +62,7 @@ Native OAuth and durable state are prerequisites within phase 1; phase 4 owns fu
 **Mode:** mvp
 **Depends on:** Phase 3
 **Requirements:** RUN-03, TICK-05, DOCK-01, DOCK-02, DOCK-03
-**Success Criteria:**
+**Success Criteria**:
 1. Continuous native and container runs synchronize changes and shut down without losing pending progress.
 2. The supplied image and Compose example validate the vault mount and retain credentials and mappings after container replacement.
 3. Host-browser TickTick authorization works for native and Docker deployments.
@@ -74,7 +74,7 @@ Native OAuth and durable state are prerequisites within phase 1; phase 4 owns fu
 **Mode:** mvp
 **Depends on:** Phase 4
 **Requirements:** COMP-01, COMP-02, COMP-03, COMP-04, COMP-05
-**Success Criteria:**
+**Success Criteria**:
 1. Separate Obsidian Tasks profiles retain checkbox associations and supported writeback without duplicating TaskNotes inbox imports.
 2. Todoist and Asana pass capability-specific synchronization and recovery checks.
 3. Linear passes its supported synchronization and writeback checks.
@@ -86,7 +86,7 @@ Native OAuth and durable state are prerequisites within phase 1; phase 4 owns fu
 **Mode:** mvp
 **Depends on:** Phase 5
 **Requirements:** MAC-01, REL-01
-**Success Criteria:**
+**Success Criteria**:
 1. The existing macOS app runs manual/automatic synchronization through the shared engine and retains Apple-only integrations.
 2. Windows/Linux builds require no Apple frameworks; platform-specific dependencies remain optional.
 3. Installation/build instructions reproduce the qualified native and Docker deployments.
