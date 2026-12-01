@@ -11,7 +11,7 @@
 - [ ] **RUN-01**: Run a single synchronization cycle natively on Windows without WSL.
 - [ ] **RUN-02**: Run a single synchronization cycle natively on Linux.
 - [ ] **RUN-03**: Run continuous synchronization with orderly shutdown and persistent progress.
-- [ ] **RUN-04**: Select profiles and configuration/state locations from the CLI.
+- [ ] **RUN-04**: Select profiles from the CLI, configure them interactively or in an editor, and use the central profiles.json without a configuration-location override; retain supported state-location selection.
 - [ ] **RUN-05**: Validate configuration and preview proposed changes without modifying tasks.
 - [ ] **RUN-06**: Receive actionable logs and exit codes, with credentials excluded from output.
 
@@ -63,6 +63,8 @@
 - [ ] **REL-01**: Publish documented installation/build instructions and a verified OS/CPU and TaskNotes/plugin/mtn version support matrix.
 
 ## Review notes
+
+Phase 1 discussion (2026-12-01) clarifies RUN-04: central configuration only, interactive `config` and editor-based `config -e`, with first-time creation through either command. Current profiles.json compatibility is required; legacy config.json migration and compatibility copies are excluded. Sync defaults to preview and requires --execute for writes. See the Phase 1 context for full behavior.
 
 RUN-04 through RUN-06 include the approved CLI operational features. OAuth remains the agreed authentication path; personal API tokens are a documented alternative, not a required addition. Reopening in TickTick is not promised without qualifying its API capability. No live integration behavior has yet been verified. TaskNotes/TickTick takes implementation priority over other integrations.
 

@@ -28,6 +28,9 @@ A task edited in the vault or completed in TickTick reaches its existing counter
 
 ### Out of Scope
 
+- Legacy config.json migration or compatibility copies; use the current profiles.json schema only.
+- Command-line overrides for the central configuration location.
+
 - New Windows or Linux desktop UI. The requested interface is a CLI with background operation.
 - Hybrid task sources within a single profile. Two enabled profiles can cover the same vault.
 - Mount-free HTTP writeback in the first milestone. Original HTTP mode reads via the plugin and uses the vault for writes.
